@@ -1,0 +1,39 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: "Helvetica Neue", Helvetica, sans-serif;
+    padding: 20px;
+    background: url(./background\ image.jpg);
+    background-size:  no-repeat center center/cover;
+    position: cover;
+}
+.container{
+    text-align: center;
+    width: 40%;
+    height: 100%;
+    justify-content: center;
+}
+.container input{
+    justify-content: center;
+    align-items: center;
+    background-color: aliceblue;    
+    border: 1px solid #ddd;
+    width: 250px;
+    height: 50px;
+    margin-left: 350px;
+}
+
+.container h1{
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif, Times, serif;
+    font-size: 4rem;
+    margin-left: 450px;
+}
+.log{
+    margin-top: 20px;
+    padding: 10px;
+    height: 150px;
+    overflow-y: auto;
+}
